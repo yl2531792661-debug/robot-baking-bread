@@ -3,6 +3,7 @@
 Copies the generated entry.png (1024x1024, under 1 MiB: a tiny
 flour-dusted kitchen robot proudly hoisting a lopsided sourdough loaf
 bigger than its head) to the output directory the scorer reads.
+Revised after a local run and a visual check of the picture.
 """
 import os
 import shutil
